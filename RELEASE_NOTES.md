@@ -1,15 +1,5 @@
-# Portfolio Refresh - August 29, 2026
+# Lab 5 transient replay
 
-## Scope
+The README now includes two plots reproduced from the archived LTspice data. The oscillator analysis resolves a repeated edge in the original frequency log by measuring distinct, interpolated 2.5 V rising crossings. The original course files remain available in their existing revision.
 
-This release replaces generic portfolio wording with a source-backed map of the laboratory manual, LTspice schematics, simulation outputs, device models, and datasheets.
-
-## Included
-
-- Tagged source archive with every tracked lab file and reference document.
-- Checked `analog-lab-motion.gif` visual.
-- English review instructions that distinguish simulation evidence from physical-hardware claims.
-
-## Boundary
-
-Supplied laboratory documents and datasheets remain unmodified for provenance. The repository does not claim calibration, PCB production, or product qualification.
+The active README no longer embeds the older moving waveform. See the August 2026 release for the prior snapshot.

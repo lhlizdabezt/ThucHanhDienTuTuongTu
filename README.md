@@ -1,10 +1,6 @@
 # Analog Electronics LTspice Laboratory Archive
 
-<p align="center">
-  <img src="assets/analog-lab-motion.gif" alt="Analog electronics laboratory archive visual" width="82%" />
-</p>
-
-This archive keeps the supplied Analog Electronics laboratory manual, LTspice schematics, simulation outputs, selected exercise notes, and LM324/LM339 technical data. It is coursework evidence for circuit analysis and simulation, not a fabricated-hardware validation claim.
+LTspice coursework on operational amplifiers, comparators, timing circuits, filters, and voltage regulation. The archive preserves the original schematics, simulation outputs, and course references.
 
 ## Evidence map
 
@@ -24,13 +20,25 @@ This archive keeps the supplied Analog Electronics laboratory manual, LTspice sc
 4. Treat `.raw`, `.log`, `.op.raw`, and `.db` files as simulation evidence tied to their matching schematic.
 5. Record limitations from simulation separately from any physical measurement.
 
+## Lab 5 simulation results
+
+![Plot of the input pulse and capacitor voltage during charging and discharging](assets/rc-transient.png)
+
+The recorded [RC transient](CoHa/BAI%205%20THUC%20HANH%201.raw) applies a 0–5 V pulse to a 1 kΩ resistor and 1 µF capacitor. The [LTspice log](CoHa/BAI%205%20THUC%20HANH%201.log) gives 3.16 V after 1 ms, consistent with the expected 63.2% step response at one time constant.
+
+![Plot of the LM339 output and comparator input after startup](assets/lm339-transient.png)
+
+The recorded [LM339 transient](CoHa/BAI%205%20CHUAN%20BI%201.raw) gives 70.86 Hz from the median of 27 periods between interpolated rising crossings of 2.5 V from 0.5 to 0.9 s. The [original log](CoHa/BAI%205%20CHUAN%20BI%201.log) selects the same crossing for `T1` and `T2`, so its `Freq_Teacher` field is invalid. Use distinct crossings to measure one period.
+
+With NumPy and Matplotlib installed, run `python scripts/plot_recorded_transients.py` to regenerate both figures from the saved outputs. In LTspice, open the matching schematic and add `V(VC1)` and `V(VIN1)` for the RC trace or `V(Vout)` and `V(V-)` for the oscillator trace.
+
 ## Scope
 
 The repository shows simulation and documentation work around LM324, LM339, and NE555-related exercises present in the supplied files. It does not claim PCB production, laboratory calibration, or product qualification. Lecturer materials and datasheets are preserved in their original form for provenance.
 
 ## Release
 
-The [2026 portfolio refresh](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/tag/portfolio-refresh-2026-08-29) provides a tagged source snapshot and the checked laboratory visual. See [`RELEASE_NOTES.md`](RELEASE_NOTES.md).
+The [August 2026 archive release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/tag/portfolio-refresh-2026-08-29) preserves the original course snapshot. See [`RELEASE_NOTES.md`](RELEASE_NOTES.md) for the checked transient figures on the current branch.
 
 ## Profile and contact
 
