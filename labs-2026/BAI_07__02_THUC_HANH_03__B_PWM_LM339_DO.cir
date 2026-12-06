@@ -1,0 +1,6 @@
+* LTspice measurements and numerical settings
+.options numdgt=8
+.meas tran F_ramp_max_Hz PARAM 1/(2*1.3u)
+.meas tran F_ramp_Hz PARAM 150000
+.meas tran PWM_period_s TRIG V(pwm) VAL=2.5 RISE=1 TARG V(pwm) VAL=2.5 RISE=2
+.meas tran PWM_low_pct AVG if(V(pwm)<2.5,100,0) FROM=160u TO=200u

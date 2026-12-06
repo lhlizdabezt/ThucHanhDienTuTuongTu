@@ -1,0 +1,15 @@
+* LTspice measurements and numerical settings
+.param Vlsb=3/16
+.options numdgt=9
+Bcode qcode 0 V=if(K==1,V(q0),0) + if(K==2,V(q1),0) + if(K==3,V(q2),0) + if(K==4,V(q3),0) + if(K==5,V(q4),0) + if(K==6,V(q5),0) + if(K==7,V(q6),0) + if(K==8,V(q7),0) + if(K==9,V(q8),0) + if(K==10,V(q9),0) + if(K==11,V(q10),0) + if(K==12,V(q11),0) + if(K==13,V(q12),0) + if(K==14,V(q13),0) + if(K==15,V(q14),0)
+Bprevious qprevious 0 V=if(K==1,if(V(vin)<50u,0,5),if(K==2,V(q0),0) + if(K==3,V(q1),0) + if(K==4,V(q2),0) + if(K==5,V(q3),0) + if(K==6,V(q4),0) + if(K==7,V(q5),0) + if(K==8,V(q6),0) + if(K==9,V(q7),0) + if(K==10,V(q8),0) + if(K==11,V(q9),0) + if(K==12,V(q10),0) + if(K==13,V(q11),0) + if(K==14,V(q12),0) + if(K==15,V(q13),0))
+.save V(vin) V(qcode) V(qprevious) V(q0) V(q1) V(q2) V(q3) V(q4) V(q5) V(q6) V(q7) V(q8) V(q9) V(q10) V(q11) V(q12) V(q13) V(q14)
+
+.meas dc Code_decimal PARAM K
+.meas dc Vin_threshold_V FIND V(vin) WHEN V(qcode)=2.5 RISE=1
+.meas dc Vin_previous_V FIND V(vin) WHEN V(qprevious)=2.5 RISE=1
+.meas dc Vin_ideal_V PARAM K*Vlsb
+.meas dc DNL_V PARAM Vin_threshold_V-if(K==1,0,Vin_previous_V)-Vlsb
+.meas dc INL_V PARAM Vin_threshold_V-Vin_ideal_V
+.meas dc DNL_LSB PARAM DNL_V/Vlsb
+.meas dc INL_LSB PARAM INL_V/Vlsb

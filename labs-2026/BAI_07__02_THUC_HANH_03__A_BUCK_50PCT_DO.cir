@@ -1,0 +1,8 @@
+* LTspice measurements and numerical settings
+.param Lv=1m Cv=100u
+.options numdgt=8
+.save V(vout) V(gate) V(sw) I(L1)
+.meas tran Vout_avg_V AVG V(vout) FROM=30m TO=36m
+.meas tran Vout_pp_V PP V(vout) FROM=30m TO=36m
+.meas tran IL_min_A MIN I(L1) FROM=30m TO=36m
+.meas tran Vout_minus_ideal_V PARAM Vout_avg_V-2.5

@@ -1,5 +1,5 @@
-# Lab 5 transient replay
+# 2026 analog electronics laboratory
 
-The replay bundle includes two plots reproduced from archived LTspice Lab 5 data, the original trace files, and the Python script. Run `python scripts/plot_recorded_transients.py` with NumPy and Matplotlib installed to rebuild the figures. The checked run reproduced both committed plots and measured an LM339 oscillator frequency of 70.86 Hz over 27 interpolated periods.
+Added 72 LTspice schematic files, simulation configuration and companion netlists, selected Lab 8 trace and log files, and the bench gallery. The new material covers additional timing, amplifier, regulation, buck-converter, and converter exercises.
 
-The [August 2026 archive](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/tag/portfolio-refresh-2026-08-29) retains the reference documents and earlier materials.
+The August archive and Lab 5 replay remain available at their original tags. The Lab 5 README continues to link directly to the earlier replay bundle.

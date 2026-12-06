@@ -1,0 +1,140 @@
+LTspice 26.1.1 for Windows
+Circuit: BAI_08__02_THUC_HANH_02__NGUON_DON_5V.net
+Start Time: Mon Nov 23 00:01:40 2026
+Options:numdgt=9
+
+.step k=0
+solver = Normal
+Maximum thread count: 20
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step k=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step k=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step k=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step k=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step k=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step k=6
+Direct Newton iteration succeeded in finding operating point.
+
+.step k=7
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.501 seconds.
+Total iterations: 2718
+
+Files loaded:
+BAI_08__02_THUC_HANH_02__NGUON_DON_5V.net
+BAI_08__02_THUC_HANH_02__NGUON_DON_5V_DO.cir
+LM324.cir
+
+
+Measurement: code_decimal
+  step	K
+     1	0
+     2	1
+     3	2
+     4	3
+     5	4
+     6	5
+     7	6
+     8	7
+
+Measurement: vout_zero_v
+  step	V(vout)	at
+     1	0.400434736429	0.0001
+     2	0.400434736429	0.0001
+     3	0.400434736429	0.0001
+     4	0.400434736429	0.0001
+     5	0.400434736429	0.0001
+     6	0.400434736429	0.0001
+     7	0.400434736429	0.0001
+     8	0.400434736429	0.0001
+
+Measurement: vout_previous_v
+  step	V(vout)	at
+     1	0.400434736429	0.00035
+     2	0.400434736429	0.00035
+     3	0.712910828971	0.00035
+     4	1.02538693365	0.00035
+     5	1.33786301459	0.00035
+     6	1.65033907173	0.00035
+     7	1.962815105	0.00035
+     8	2.27529111437	0.00035
+
+Measurement: vout_v
+  step	V(vout)	at
+     1	0.400434736429	0.0009
+     2	0.712910828971	0.0009
+     3	1.02538693365	0.0009
+     4	1.33786301459	0.0009
+     5	1.65033907173	0.0009
+     6	1.962815105	0.0009
+     7	2.27529111437	0.0009
+     8	2.58776709976	0.0009
+
+Measurement: vout_ideal_v
+  step	0.4+(1)*K*Vlsb
+     1	0.4
+     2	0.7125
+     3	1.025
+     4	1.3375
+     5	1.65
+     6	1.9625
+     7	2.275
+     8	2.5875
+
+Measurement: dnl_v
+  step	if(K==0,0,1*(Vout_V-Vout_previous_V)-Vlsb)
+     1	0
+     2	-2.39074585167e-05
+     3	-2.38953179588e-05
+     4	-2.39190631313e-05
+     5	-2.39428644997e-05
+     6	-2.39667220399e-05
+     7	-2.39906359369e-05
+     8	-2.40146063639e-05
+
+Measurement: inl_v
+  step	if(K==0,0,1*(Vout_V-Vout_zero_V)-K*Vlsb)
+     1	0
+     2	-2.39074585155e-05
+     3	-4.78027764745e-05
+     4	-7.17218396071e-05
+     5	-9.56647041033e-05
+     6	-0.000119631426143
+     7	-0.000143622062081
+     8	-0.000167636668444
+
+Measurement: dnl_lsb
+  step	DNL_V/Vlsb
+     1	0
+     2	-7.65038672535e-05
+     3	-7.64650174681e-05
+     4	-7.654100202e-05
+     5	-7.6617166399e-05
+     6	-7.66935105275e-05
+     7	-7.67700349982e-05
+     8	-7.68467403645e-05
+
+Measurement: inl_lsb
+  step	INL_V/Vlsb
+     1	0
+     2	-7.65038672498e-05
+     3	-0.000152968884719
+     4	-0.000229509886743
+     5	-0.00030612705313
+     6	-0.000382820563658
+     7	-0.000459590598659
+     8	-0.000536437339022

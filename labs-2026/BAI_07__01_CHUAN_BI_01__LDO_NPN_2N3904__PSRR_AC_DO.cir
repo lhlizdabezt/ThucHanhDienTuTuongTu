@@ -1,0 +1,8 @@
+* LTspice measurements and numerical settings
+.options numdgt=8
+.meas ac PSRR_10_dB FIND db(V(vin)/V(vout)) AT=10
+.meas ac PSRR_100_dB FIND db(V(vin)/V(vout)) AT=100
+.meas ac PSRR_1K_dB FIND db(V(vin)/V(vout)) AT=1k
+.meas ac PSRR_10K_dB FIND db(V(vin)/V(vout)) AT=10k
+.meas ac PSRR_100K_dB FIND db(V(vin)/V(vout)) AT=100k
+.meas ac PSRR_1MEG_dB FIND db(V(vin)/V(vout)) AT=1Meg

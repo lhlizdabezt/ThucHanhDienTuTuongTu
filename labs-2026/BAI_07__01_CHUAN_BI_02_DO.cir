@@ -1,0 +1,7 @@
+* LTspice measurements and numerical settings
+.options numdgt=8
+.meas tran Vout_min_V MIN V(vout) FROM=8m TO=10m
+.meas tran Vout_avg_V AVG V(vout) FROM=8m TO=10m
+.meas tran Vout_max_V MAX V(vout) FROM=8m TO=10m
+.meas tran Ripple_pp_V PP V(vout) FROM=8m TO=10m
+.meas tran Trong_dai_9p5_10V PARAM if((Vout_min_V>=9.5)*(Vout_max_V<=10),1,0)

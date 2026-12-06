@@ -1,6 +1,6 @@
 # Analog Electronics LTspice Laboratory Archive
 
-LTspice coursework on operational amplifiers, comparators, timing circuits, filters, and voltage regulation. The archive preserves the original schematics, simulation outputs, and course references.
+LTspice and benchtop coursework on operational amplifiers, comparators, timing circuits, filters, voltage regulation, and data conversion. Review the archived simulations or follow the 2026 circuit and photo collection below.
 
 ## Evidence map
 
@@ -32,13 +32,50 @@ The recorded [LM339 transient](CoHa/BAI%205%20CHUAN%20BI%201.raw) gives 70.86 Hz
 
 With NumPy and Matplotlib installed, run `python scripts/plot_recorded_transients.py` to regenerate both figures from the saved outputs. In LTspice, open the matching schematic and add `V(VC1)` and `V(VIN1)` for the RC trace or `V(Vout)` and `V(V-)` for the oscillator trace.
 
+
+## 2026 circuit files and bench records
+
+The [2026 circuit set](labs-2026/) contains 72 LTspice schematics, companion SPICE includes, plot settings, and saved Lab 8 traces. It covers timing, amplification, regulation, switching converters, and data conversion.
+
+| Topic | Example |
+| --- | --- |
+| Lab 5 timing and transient analysis | [RC transient schematic](labs-2026/BAI_05__02_THUC_HANH_01.asc) |
+| Lab 6 amplifiers | [Differential input example](labs-2026/BAI_06__02_THUC_HANH_01B__VI_SAI_180DEG.asc) and [antilog bandwidth](labs-2026/BAI_06__02_THUC_HANH_04B__ANTI_LOG_BANDWIDTH.asc) |
+| Lab 7 regulation and switching | [NMOS low-dropout regulator](labs-2026/BAI_07__02_THUC_HANH_02__LDO_NMOS_IRF530.asc), [50% duty-cycle buck converter](labs-2026/BAI_07__02_THUC_HANH_03__A_BUCK_50PCT.asc), and [feedback converter](labs-2026/BAI_07__02_THUC_HANH_03__B_BUCK_HOI_TIEP_100OHM.asc) |
+| Lab 8 converters | [3-bit flash ADC](labs-2026/BAI_08__01_CHUAN_BI_03__FLASH_ADC_3BIT.asc), [4-bit flash ADC](labs-2026/BAI_08__01_CHUAN_BI_03__FLASH_ADC_4BIT.asc), and [single-supply DAC test](labs-2026/BAI_08__02_THUC_HANH_02__NGUON_DON_5V.asc) |
+
+![Wired analog circuit on a Lab 5 breadboard](assets/lab-gallery-2026/lab-5-breadboard.jpg)
+
+Lab 5 breadboard during prototype testing.
+
+![Oscilloscope displaying repetitive square-wave transitions during Lab 5](assets/lab-gallery-2026/lab-5-scope-square-wave.jpg)
+
+Lab 5 timing waveform captured on the oscilloscope. Keep the probe attenuation and voltage reference with any measurement you report.
+
+![Buck converter simulation with inductor current, gate pulses, feedback signal, and output voltage](assets/lab-gallery-2026/lab-7-buck-output-waveform.png)
+
+Lab 7 simulated feedback converter. The traces show inductor current, gate and PWM signals, comparator inputs, and output voltage over the selected time window.
+
+![Seven comparator outputs change state as the simulated input crosses successive thresholds](assets/lab-gallery-2026/lab-8-flash-adc-waveforms.png)
+
+Lab 8 simulated 3-bit flash ADC comparator thresholds during a DC input-voltage sweep. A fresh LTspice AC sweep of the Lab 6 antilog example located the recorded -3.01 dB point at approximately 29.67 kHz relative to the 1 kHz gain.
+
+The [bench gallery](assets/lab-gallery-2026/) preserves additional oscilloscope, breadboard, and test-board photographs by lab. The instrument photographs and simulator captures document different measurement contexts.
+
+## FAQ
+
+**How do I distinguish generated outputs from schematic inputs?** Open the `.asc` in LTspice with the corresponding `.cir` and `.asy` files nearby. Use `.plt` for saved plot configuration, `.raw` for waveforms, and `.log` for simulator measurements and diagnostics.
+
+**Can I compare a multimeter or scope image directly with a simulated trace?** Match the circuit revision, supply conditions, probe scaling, reference node, and input settings before comparing values.
 ## Scope
 
-The repository shows simulation and documentation work around LM324, LM339, and NE555-related exercises present in the supplied files. It does not claim PCB production, laboratory calibration, or product qualification. Lecturer materials and datasheets are preserved in their original form for provenance.
+The circuit studies use LM324, LM339, and NE555 models where identified in the schematics. The bench photos record classroom measurements. The legacy archive preserves its original references.
 
 ## Release
 
-Download the [Lab 5 replay bundle](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/latest/download/Analog-Lab-5-Transient-Replay.zip) for the plotting script, the two saved traces, and the generated figures. The [August 2026 archive release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/tag/portfolio-refresh-2026-08-29) preserves the earlier course snapshot.
+The [latest 2026 lab release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/latest) includes the circuit files, recorded outputs, and gallery.
+
+Download the [Lab 5 replay bundle](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/download/portfolio-refresh-2026-12-07/Analog-Lab-5-Transient-Replay.zip) for the plotting script, the two saved traces, and the generated figures. The [August 2026 archive release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/tag/portfolio-refresh-2026-08-29) preserves the earlier course snapshot.
 
 ## Profile and contact
 

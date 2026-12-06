@@ -1,0 +1,14 @@
+* LTspice measurements and numerical settings
+.param T1=4/F T2=10/F
+.options plotwinsize=0 numdgt=8
+.save V(vin) V(vout) V(ctrl) I(VIN)
+.meas tran vout_V AVG V(vout) FROM={T1} TO={T2}
+.meas tran vin_avg_V AVG V(vin) FROM={T1} TO={T2}
+.meas tran vin_pp_V PP V(vin) FROM={T1} TO={T2}
+.meas tran vout_pp_V PP V(vout) FROM={T1} TO={T2}
+.meas tran p_in_W AVG -V(vin)*I(VIN) FROM={T1} TO={T2}
+.meas tran p_load_W AVG V(vout)**2/500 FROM={T1} TO={T2}
+.meas tran vdo_V PARAM vin_avg_V-vout_V
+.meas tran psrr_pp_dB PARAM 20*log10(vin_pp_V/max(vout_pp_V,1p))
+.meas tran eta_pct PARAM 100*p_load_W/p_in_W
+.meas tran eta_approx_pct PARAM 20*vout_V

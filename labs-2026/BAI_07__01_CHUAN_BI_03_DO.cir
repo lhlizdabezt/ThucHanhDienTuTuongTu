@@ -1,0 +1,21 @@
+* LTspice measurements and numerical settings
+.param T1=ceil(max(0.005*F,1))/F T2=T1+max(2/F,1m)
+
+.options plotwinsize=0 numdgt=8
+BSINE mixs 0 V=(V(vout)-2.5)*sin(2*pi*F*time)
+BCOS mixc 0 V=(V(vout)-2.5)*cos(2*pi*F*time)
+ .save V(mixs) V(mixc)
+.save V(vin) V(vout) V(ctrl) I(VIN) V(vpump) V(clk) V(clkb) I(VCLK) I(VCLKB)
+.meas tran vout_V AVG V(vout) FROM={T1} TO={T2}
+.meas tran vin_avg_V AVG V(vin) FROM={T1} TO={T2}
+.meas tran vin_pp_V PP V(vin) FROM={T1} TO={T2}
+.meas tran vout_pp_V PP V(vout) FROM={T1} TO={T2}
+.meas tran p_in_W AVG -V(vin)*I(VIN)-V(clk)*I(VCLK)-V(clkb)*I(VCLKB) FROM={T1} TO={T2}
+.meas tran p_load_W AVG V(vout)**2/500 FROM={T1} TO={T2}
+.meas tran tone_s AVG V(mixs) FROM={T1} TO={T2}
+.meas tran tone_c AVG V(mixc) FROM={T1} TO={T2}
+.meas tran vdo_V PARAM vin_avg_V-vout_V
+.meas tran psrr_pp_dB PARAM 20*log10(vin_pp_V/max(vout_pp_V,1p))
+.meas tran psrr_tone_dB PARAM 20*log10(0.2/max(2*sqrt(tone_s**2+tone_c**2),1p))
+.meas tran eta_pct PARAM 100*p_load_W/p_in_W
+.meas tran eta_approx_pct PARAM 20*vout_V

@@ -1,0 +1,21 @@
+* LTspice measurements and numerical settings
+.param Tend=if(Lv>10m,0.12,0.040) Tss=Tend-5m
+BEA ea 0 V=if(time<0.5m,0.9,limit(V(ve),0.5,1.85))
+BG drv 0 V=V(vin)*(0.5+0.5*tanh((V(pwm)-2.5)/0.25))
+Rgate drv gate 22
+.options numdgt=8 method=gear reltol=0.003
+
+
+.save V(vin) V(vout) V(gate) V(pwm) V(triangle) V(ve) I(L1) I(VIN) V(square) I(VSQ) V(ref) I(VREF) V(drv) I(BG)
+.meas tran Vout_avg_V AVG V(vout) FROM={Tss} TO={Tend}
+.meas tran Vout_pp_V PP V(vout) FROM={Tss} TO={Tend}
+.meas tran Dist_ss_V MAX abs(V(vout)-2.5) FROM={Tss} TO={Tend}
+.meas tran Startup_first_95_s WHEN V(vout)=2.375 RISE=1
+.meas tran Startup_last_5pct_s WHEN abs(V(vout)-2.5)=0.125 FALL=LAST
+.meas tran In_5pct_at_end PARAM if(Dist_ss_V<=0.125,1,0)
+
+.meas tran Vin_pp_V PP V(vin) FROM={Tss} TO={Tend}
+.meas tran PSRR_pp_dB PARAM 20*log10(Vin_pp_V/max(Vout_pp_V,1p))
+.meas tran Pin_W AVG -V(vin)*I(VIN)-V(square)*I(VSQ)-V(ref)*I(VREF)+max(-V(drv)*I(BG),0) FROM={Tss} TO={Tend}
+.meas tran Pload_W AVG V(vout)**2/Rload FROM={Tss} TO={Tend}
+.meas tran Eta_pct PARAM 100*Pload_W/Pin_W

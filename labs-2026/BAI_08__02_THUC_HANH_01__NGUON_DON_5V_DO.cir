@@ -1,0 +1,15 @@
+* LTspice measurements and numerical settings
+.param N=3 Vlogic=5 Vlsb={Vlogic/40}
+.options numdgt=9
+
+.func drive(t) if(t<0.15m,0,if(t<0.45m,max(K-1,0),K))
+.func bitn(p,t) floor(drive(t)/p)-2*floor(drive(t)/(2*p))
+.meas tran Code_decimal PARAM K
+.meas tran Vout_zero_V FIND V(vout) AT=0.1m
+.meas tran Vout_previous_V FIND V(vout) AT=0.35m
+.meas tran Vout_V FIND V(vout) AT=0.9m
+.meas tran Vout_ideal_V PARAM 1.41+(-1)*K*Vlsb
+.meas tran DNL_V PARAM if(K==0,0,-1*(Vout_V-Vout_previous_V)-Vlsb)
+.meas tran INL_V PARAM if(K==0,0,-1*(Vout_V-Vout_zero_V)-K*Vlsb)
+.meas tran DNL_LSB PARAM DNL_V/Vlsb
+.meas tran INL_LSB PARAM INL_V/Vlsb

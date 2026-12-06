@@ -1,0 +1,10 @@
+* LTspice measurements and numerical settings
+.param N=6 Vlogic=1.25 Vlsb={2*Vlogic/(2**N)}
+.options numdgt=9
+.meas tran Vout_code00_V FIND V(vout) AT=0.8m
+.meas tran Vout_code01_V FIND V(vout) AT=1.8m
+.meas tran Vout_code15_V FIND V(vout) AT=15.8m
+.meas tran Vout_code31_V FIND V(vout) AT=31.8m
+.meas tran Vout_code32_V FIND V(vout) AT=32.8m
+.meas tran Vout_code47_V FIND V(vout) AT=47.8m
+.meas tran Vout_code63_V FIND V(vout) AT=63.8m

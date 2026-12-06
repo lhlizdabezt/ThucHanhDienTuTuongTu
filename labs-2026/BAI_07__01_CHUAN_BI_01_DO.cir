@@ -1,0 +1,34 @@
+* LTspice measurements and numerical settings
+.param T1=4/F T2=10/F
+.options plotwinsize=0 numdgt=8
+.save V(vinA) V(voutA) V(ctrlA) I(VINA) V(vinB) V(voutB) V(ctrlB) I(VINB) V(vinC) V(voutC) V(ctrlC) I(VINC)
+.meas tran A_vout_V AVG V(voutA) FROM={T1} TO={T2}
+.meas tran A_vin_avg_V AVG V(vinA) FROM={T1} TO={T2}
+.meas tran A_vin_pp_V PP V(vinA) FROM={T1} TO={T2}
+.meas tran A_vout_pp_V PP V(voutA) FROM={T1} TO={T2}
+.meas tran A_p_in_W AVG -V(vinA)*I(VINA) FROM={T1} TO={T2}
+.meas tran A_p_load_W AVG V(voutA)**2/500 FROM={T1} TO={T2}
+.meas tran A_vdo_V PARAM A_vin_avg_V-A_vout_V
+.meas tran A_psrr_pp_dB PARAM 20*log10(A_vin_pp_V/max(A_vout_pp_V,1p))
+.meas tran A_eta_pct PARAM 100*A_p_load_W/A_p_in_W
+.meas tran A_eta_approx_pct PARAM 20*A_vout_V
+.meas tran B_vout_V AVG V(voutB) FROM={T1} TO={T2}
+.meas tran B_vin_avg_V AVG V(vinB) FROM={T1} TO={T2}
+.meas tran B_vin_pp_V PP V(vinB) FROM={T1} TO={T2}
+.meas tran B_vout_pp_V PP V(voutB) FROM={T1} TO={T2}
+.meas tran B_p_in_W AVG -V(vinB)*I(VINB) FROM={T1} TO={T2}
+.meas tran B_p_load_W AVG V(voutB)**2/500 FROM={T1} TO={T2}
+.meas tran B_vdo_V PARAM B_vin_avg_V-B_vout_V
+.meas tran B_psrr_pp_dB PARAM 20*log10(B_vin_pp_V/max(B_vout_pp_V,1p))
+.meas tran B_eta_pct PARAM 100*B_p_load_W/B_p_in_W
+.meas tran B_eta_approx_pct PARAM 20*B_vout_V
+.meas tran C_vout_V AVG V(voutC) FROM={T1} TO={T2}
+.meas tran C_vin_avg_V AVG V(vinC) FROM={T1} TO={T2}
+.meas tran C_vin_pp_V PP V(vinC) FROM={T1} TO={T2}
+.meas tran C_vout_pp_V PP V(voutC) FROM={T1} TO={T2}
+.meas tran C_p_in_W AVG -V(vinC)*I(VINC) FROM={T1} TO={T2}
+.meas tran C_p_load_W AVG V(voutC)**2/500 FROM={T1} TO={T2}
+.meas tran C_vdo_V PARAM C_vin_avg_V-C_vout_V
+.meas tran C_psrr_pp_dB PARAM 20*log10(C_vin_pp_V/max(C_vout_pp_V,1p))
+.meas tran C_eta_pct PARAM 100*C_p_load_W/C_p_in_W
+.meas tran C_eta_approx_pct PARAM 20*C_vout_V
