@@ -38,7 +38,7 @@ The repository shows simulation and documentation work around LM324, LM339, and 
 
 ## Release
 
-The [August 2026 archive release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/tag/portfolio-refresh-2026-08-29) preserves the original course snapshot. See [`RELEASE_NOTES.md`](RELEASE_NOTES.md) for the checked transient figures on the current branch.
+Download the [Lab 5 replay bundle](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/latest/download/Analog-Lab-5-Transient-Replay.zip) for the plotting script, the two saved traces, and the generated figures. The [August 2026 archive release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/tag/portfolio-refresh-2026-08-29) preserves the earlier course snapshot.
 
 ## Profile and contact
 

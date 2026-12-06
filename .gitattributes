@@ -10,3 +10,6 @@
 *.jpeg binary
 *.pptx binary
 *.docx binary
+
+/*.pdf export-ignore
+/CoHa/*.cir export-ignore
