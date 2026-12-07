@@ -9,6 +9,7 @@ Luong Hai Long built and measured this circuit for the analog electronics labora
 | Artifact | Contents |
 | --- | --- |
 | [Lab report](de10-dac-report.pdf) and [Typst source](de10-dac-report.typ) | Circuit derivation, measurement method, and eight-code results |
+| [Student measurements record](de10-dac-measurements.pdf) and [Typst source](de10-dac-measurements.typ) | English transcription of the student response and recorded eight-code worksheet values |
 | [Single-supply circuit](lm324-dac-5v.asc) · [plot settings](lm324-dac-5v.plt) · [transient data](lm324-dac-5v.raw) | 5 V LM324 supply and 0 V/5 V code inputs |
 | [Headroom comparison](lm324-dac-headroom.asc) · [plot settings](lm324-dac-headroom.plt) · [transient data](lm324-dac-headroom.raw) | +12 V and −1 V LM324 supply rails with the same input levels |
 | [Eight-code data](code-sweep.csv) · [plot script](plot_code_sweep.py) | Recorded breadboard values, simulated values, and ideal values |

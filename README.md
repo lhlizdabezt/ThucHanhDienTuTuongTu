@@ -56,17 +56,21 @@ Lab 5 timing waveform captured on the oscilloscope. Keep the probe attenuation a
 
 Lab 7 simulated feedback converter. The traces show inductor current, gate and PWM signals, comparator inputs, and output voltage over the selected time window.
 
+![The AC simulation plots the LM324 antilog amplifier gain and marks its 3.01 dB drop](assets/lab-gallery-2026/lab-6-antilog-ac-sweep.png)
+
+The Lab 6 LM324 antilog amplifier reaches its first 3.01 dB drop at approximately 29.67 kHz relative to its simulated 1 kHz gain. To reproduce the figure, run the [Lab 6 AC schematic](labs-2026/BAI_06__02_THUC_HANH_04B__ANTI_LOG_BANDWIDTH.asc) in LTspice. Pass the generated AC `.raw` file to `python scripts/plot_antilog_response.py`. The script exports the [frequency and gain data](labs-2026/antilog-ac-sweep.csv) and regenerates the plot.
+
 ![Seven comparator outputs change state as the simulated input crosses successive thresholds](assets/lab-gallery-2026/lab-8-flash-adc-waveforms.png)
 
-Lab 8 simulated 3-bit flash ADC comparator thresholds during a DC input-voltage sweep. A fresh LTspice AC sweep of the Lab 6 antilog example located the recorded -3.01 dB point at approximately 29.67 kHz relative to the 1 kHz gain.
+Lab 8 simulated 3-bit flash ADC comparator thresholds during a DC input-voltage sweep. The [4-bit capture](assets/lab-gallery-2026/lab-8-four-bit-flash-adc.png) shows the corresponding 15 comparator outputs. The [Lab 7 regulator PSRR capture](assets/lab-gallery-2026/lab-7-npn-regulator-psrr.png) and [Lab 5 alternate-duty-cycle scope photo](assets/lab-gallery-2026/lab-5-scope-alternate-duty-cycle.jpg) are available in the gallery.
 
-The [bench gallery](assets/lab-gallery-2026/) preserves additional oscilloscope, breadboard, and test-board photographs by lab. The instrument photographs and simulator captures document different measurement contexts.
+The [bench gallery](assets/lab-gallery-2026/) preserves oscilloscope, breadboard, and test-board photographs by lab. The [capture archive](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/latest/download/analog-lab-captures-2026.zip) adds original waveform captures and bench photos. Its index records the source filename and SHA-256 of each public image. Simulator captures are cropped to their plots, and photo metadata is removed.
 
 ## Exercise 10 — LM324 R–2R DAC
 
 ![The 3-bit DAC code sweep compares ideal, simulated, and breadboard voltage](de10-dac/dac-code-sweep.png)
 
-The [Exercise 10 lab report and circuit files](de10-dac/README.md) compare a 3-bit ladder and gain-of-two LM324 stage under two supply conditions. The 5 V model leveled off near 3.495 V, compared with approximately 3.60 V on the breadboard. An increased-headroom simulation reproduced all eight levels within 2 mV of the ideal transfer function. The folder includes the two LTspice schematics, their saved transient data, a reproducible plot, and the editable report.
+The [Exercise 10 lab report and circuit files](de10-dac/README.md) compare a 3-bit ladder and gain-of-two LM324 stage under two supply conditions. The 5 V model leveled off near 3.495 V, compared with approximately 3.60 V on the breadboard. An increased-headroom simulation reproduced all eight levels within 2 mV of the ideal transfer function. The folder includes the two LTspice schematics, their saved transient data, a reproducible plot, the editable report, and the [student measurements record](de10-dac/de10-dac-measurements.pdf).
 
 ## FAQ
 

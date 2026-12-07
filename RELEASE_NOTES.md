@@ -1,5 +1,5 @@
-# Analog Electronics Laboratory v1.2.1
+# Analog Electronics Laboratory v1.2.2
 
-- Added the Exercise 10 3-bit R–2R DAC from the 2026 analog electronics lab, with two LTspice circuits, plot settings, measured data, and a searchable lab report.
-- Replayed all eight code points in LTspice 26.1.1 for both supply configurations. The 5 V model plateaued near 3.495 V. The wider-rail model stayed within 2 mV of the ideal transfer function.
-- Preserved the original breadboard readings and linked the English comparison figure and editable report in the repository guide.
+- Added a standalone English record of the Exercise 10 DAC measurements with all 24 worksheet values and an editable Typst source.
+- Replayed the Lab 6 LM324 antilog AC sweep in LTspice 26.1.1. The simulated voltage gain first drops 3.01 dB below its 1 kHz value at approximately 29.67 kHz. The CSV and plotting script reproduce the figure.
+- Published an indexed archive of 60 laboratory waveform captures and bench photographs. The source archive includes the report, circuit files, data, and selected gallery images.
