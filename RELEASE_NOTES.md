@@ -1,5 +1,5 @@
-# 2026 analog electronics laboratory
+# Analog Electronics Laboratory v1.2.1
 
-Added 72 LTspice schematic files, simulation configuration and companion netlists, selected Lab 8 trace and log files, and the bench gallery. The new material covers additional timing, amplifier, regulation, buck-converter, and converter exercises.
-
-The August archive and Lab 5 replay remain available at their original tags. The Lab 5 README continues to link directly to the earlier replay bundle.
+- Added the Exercise 10 3-bit R–2R DAC from the 2026 analog electronics lab, with two LTspice circuits, plot settings, measured data, and a searchable lab report.
+- Replayed all eight code points in LTspice 26.1.1 for both supply configurations. The 5 V model plateaued near 3.495 V. The wider-rail model stayed within 2 mV of the ideal transfer function.
+- Preserved the original breadboard readings and linked the English comparison figure and editable report in the repository guide.

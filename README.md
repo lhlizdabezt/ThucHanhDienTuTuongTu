@@ -6,7 +6,7 @@ LTspice and benchtop coursework on operational amplifiers, comparators, timing c
 
 | Material | Path | Review use |
 |---|---|---|
-| Laboratory schematics | [`CoHa/`](CoHa/) | LTspice `.asc` files for preparation and practice across eight lab sets. |
+| Laboratory schematics | [`CoHa/`](CoHa/) | LTspice `.asc` files for preparation and practice across eight lab sets, plus the [2026 circuit files](labs-2026/). |
 | Device models | [`CoHa/LM324.cir`](CoHa/LM324.cir), [`CoHa/LM339.cir`](CoHa/LM339.cir) | Simulation support for operational-amplifier and comparator exercises. |
 | Lab manual | [`Labs Dientu_tuongtu_unlocked.pdf`](Labs%20Dientu_tuongtu_unlocked.pdf) | 106-page supplied laboratory reference. |
 | Datasheets | [`LM324 Texas.pdf`](LM324%20Texas.pdf), [`LM339N texas.pdf`](LM339N%20texas.pdf) | Manufacturer device references. |
@@ -61,6 +61,12 @@ Lab 7 simulated feedback converter. The traces show inductor current, gate and P
 Lab 8 simulated 3-bit flash ADC comparator thresholds during a DC input-voltage sweep. A fresh LTspice AC sweep of the Lab 6 antilog example located the recorded -3.01 dB point at approximately 29.67 kHz relative to the 1 kHz gain.
 
 The [bench gallery](assets/lab-gallery-2026/) preserves additional oscilloscope, breadboard, and test-board photographs by lab. The instrument photographs and simulator captures document different measurement contexts.
+
+## Exercise 10 — LM324 R–2R DAC
+
+![The 3-bit DAC code sweep compares ideal, simulated, and breadboard voltage](de10-dac/dac-code-sweep.png)
+
+The [Exercise 10 lab report and circuit files](de10-dac/README.md) compare a 3-bit ladder and gain-of-two LM324 stage under two supply conditions. The 5 V model leveled off near 3.495 V, compared with approximately 3.60 V on the breadboard. An increased-headroom simulation reproduced all eight levels within 2 mV of the ideal transfer function. The folder includes the two LTspice schematics, their saved transient data, a reproducible plot, and the editable report.
 
 ## FAQ
 
