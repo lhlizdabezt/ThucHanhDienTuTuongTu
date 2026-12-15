@@ -1,3 +1,9 @@
+# Analog Electronics Laboratory v1.3.2
+
+Corrected the six AC measurements for the LM339 and 2N3904 regulator. LTspice now reports 73.73 dB at 1 kHz. The [Lab 7 guide](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/tree/v1.3.2/lab-07) explains why a denser sweep near 148 kHz matters.
+
+The analysis package contains two CSV files, the AC schematic and measurement include, a Python check, and the figure. The 45 original LTspice screenshots have a separate index. The circuit models remain in the [circuit library](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/tree/v1.3.2/labs-2026).
+
 # Analog Electronics Laboratory v1.3.1
 
 Three original LTspice captures document the Lab 6 diode and transistor feedback circuits and the diode input stage. The four new sweeps include 2,964 simulated points. The Python check validates the grids and reproduces the 29.67 kHz half-power crossing for Exercise 4B.

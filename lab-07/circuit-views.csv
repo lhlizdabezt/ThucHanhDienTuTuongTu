@@ -1,0 +1,46 @@
+image,sha256,corresponding schematic or status
+lab-03-lm324-inverting-stage.png,55bdb2e287a3a6a1011148ce057360b9addc24d762e435beca1047f51eef77f2,Earlier development view
+lab-06-1n4148-feedback.png,d7cdeefb38040c6dbd81ea0881a9d9d0cc3daa7da823ffd57e33df08716bac63,Earlier development view
+lab-06-feedback-bjt-10k.png,7739aed077cd5377b40e8a661c85244cc52c46d2b321bb08d6b428717e6b2c5f,Earlier development view
+lab-06-diode-input.png,5c906e1da040f37d9acac04290bb51a1325f79a77e55a429464b966d65597607,Earlier development view
+lab-06-feedback-bjt-1k.png,1b2160cc00f49bb393450ae81ca4f865520785c88115bf2c10dbfb58c5179833,Earlier development view
+lab-06-transistor-input-a.png,a234778661dc56399cc650aa1e14851174b974c94c1fe9362b2251c641eb14ce,Earlier development view
+lab-06-transistor-input-b.png,36b1f82d914fe3f294da76b0bbbe3b858c68902ddc343b67ae4930c1e8b2608c,Earlier development view
+lab-06-transistor-dc-sweep.png,3b09f62bdf77653483d031d04d06e93e7fb53638b50ae4e6a9f466da8a97e533,Earlier development view
+lab-06-amplifier-measurements.png,308f58b686ffa97667e5d252ac0457e1ce7355d918e4325df67a7e29c267bdf1,Earlier development view
+lab-06-log-amplifier.png,9780d0baff2bdd30d3ab2d56fdf164b0a39bb9b81aa8a3e8744f33df21ddc6c1,Earlier development view
+lab-06-antilog-bias.png,7cf0841dca810950c7b3e901c3c17a555460e88072985ff9a809d8142ed0b6a6,Earlier development view
+lab-06-antilog-ac.png,94d5b30933339fc256120dc87495f675d256c9b6315e7c2720eb5a2126847ef2,Earlier development view
+lab-07-2n3904-ac.png,0e2bf1b6fe28346bb215d8d3194cbc8500e788c01af0c6bced0bed2bcc48532f,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_07__01_CHUAN_BI_01__LDO_NPN_2N3904__PSRR_AC.asc
+lab-07-2n3904-transient.png,bf7822f0755984317a071c082019c5029a5812f153c909d6cf9576b67fd1ef47,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_07__01_CHUAN_BI_01__LDO_NPN_2N3904.asc
+lab-07-irf7406.png,4fb62072b826cdd004150e90bea433bf0e676a845e2b08631e0bcc2eef6c7eac,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_07__01_CHUAN_BI_01__LDO_PMOS_IRF7406.asc
+lab-07-2n3906.png,6b9053bb3cb21a8d0b1e213673232b7a99172c4c27b1302c98de20f5906a7fb3,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_07__01_CHUAN_BI_01__LDO_PNP_2N3906.asc
+lab-07-regulator-comparison.png,7d6eced841244751a93454dadb364d09147e5233c05ef7d775b4e753b44e4f05,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_07__01_CHUAN_BI_01.asc
+lab-07-charge-pump.png,a5e6267fc3e8c947060c4725f6f7648084bdf9f493cad3305b07e7ac79ceaf24,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_07__01_CHUAN_BI_02.asc
+lab-07-boosted-gate-1khz.png,a6d1be07904c3930734d1a1487d43539ae1ef67ef4c7c6905840cb8e10404a86,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_07__01_CHUAN_BI_03__F_000001000Hz.asc
+lab-07-boosted-gate.png,e2f29331b84f0ac16a197ec842e6c407ff9c17995b82c3c1266ca515afa27119,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_07__01_CHUAN_BI_03.asc
+lab-07-npn-divider.png,bc22868006390ac0ef08c84141586e68145b76ae4696bcec0d9eba29ba32f718,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_07__02_THUC_HANH_01__LDO_NPN_2N3904.asc
+lab-07-pnp-divider.png,888c5c5520076e1184cdf6a8fbef8ddca99b4752d8409223347c048ba792b45f,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_07__02_THUC_HANH_01__LDO_PNP_2N3906.asc
+lab-07-nmos-1khz.png,7f3467f9f34c6c1a921eedb83412867439e85d26d8231264b9a923d708184de6,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_07__02_THUC_HANH_02__LDO_NMOS_IRF530__F_000001000Hz.asc
+lab-07-nmos.png,bbb0a889335f04241d3f7df725e18030aac12579bb44e7807468966d087f2856,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_07__02_THUC_HANH_02__LDO_NMOS_IRF530.asc
+lab-07-buck-open-loop.png,0b8e38cd113cedcedb2c58003acb3404656fac3b6eee726c7cbda840e2daa186,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_07__02_THUC_HANH_03__A_BUCK_50PCT.asc
+lab-07-buck-feedback.png,c3bac3cc7befb7f408bd6ea14a3ee8cf3e9fe524b9c5043013d6a6f8634dbad9,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_07__02_THUC_HANH_03__B_BUCK_HOI_TIEP_100OHM.asc
+lab-07-pwm.png,4ad4457c8a6fee3efe8055288329456fc2cec932aed570d0d939b6596127f62f,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_07__02_THUC_HANH_03__B_PWM_LM339.asc
+lab-07-buck-load-sweep.png,e7c3df6f143ae240207e002c0789e9ad69d76f01045632b6a3b9e86930818a31,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_07__02_THUC_HANH_03__C_BUCK_QUET_R.asc
+lab-07-buck-inductance-sweep.png,51eace6ecd312bd7f853cddb40ed0c12473ceb50775ac5cc74635274199d02d3,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_07__02_THUC_HANH_03__D_BUCK_QUET_L.asc
+lab-07-buck-capacitance-sweep.png,cb4cdab33a7b2bf56d0e12ae65096eff94af1626f3c8fa56ce59654d7078de1c,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_07__02_THUC_HANH_03__E_BUCK_QUET_C.asc
+lab-08-six-bit-ladder.png,ff50245033fd6c89eb6a7eb25236c1bcf810ca782967753d65f437168162f2fc,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_08__01_CHUAN_BI_01.asc
+lab-08-flash-3-bit.png,02e432d5a99c03e2b19f6fe85418816ad10c6cc48c1deb4cdaa61f6f842fa9f7,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_08__01_CHUAN_BI_03__FLASH_ADC_3BIT.asc
+lab-08-flash-4-bit.png,0e6eb057f9973613f09e551e5422d17a138ecd597c076c52bfa7217101d9e56f,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_08__01_CHUAN_BI_03__FLASH_ADC_4BIT.asc
+lab-08-weighted-single-supply.png,659d9389cb8291b70b20b90225a2ac774b954e647f761d8349b93ef7df109b24,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_08__02_THUC_HANH_01__NGUON_DON_5V.asc
+lab-08-weighted-split-supply.png,9405739a01cc955619e2dfb8d5a130e0bec6d97361797234916c351c21d778fa,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_08__02_THUC_HANH_01.asc
+lab-08-ladder-single-supply.png,b3076947b6f6c306f4f12a6c22116e03b7df555b09d74a0132e1cb003c32a8cd,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_08__02_THUC_HANH_02__NGUON_DON_5V.asc
+lab-08-ladder-split-supply.png,63f038ad15b83423a83d4d6eb2fa178af2c791b26961033cb50b21b191a062fe,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_08__02_THUC_HANH_02.asc
+lab-08-flash-2-bit.png,b2a4bd834c768e08642c53069760b7d9eea10ccf833464b8f7fda904008a9d84,https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.2/labs-2026/BAI_08__02_THUC_HANH_03.asc
+lab-07-early-lm324-a.png,7ab1cf8ee0f20a80bc34fba59c0bd59458ee346ceb4509db3e54d2dd2748ec78,Earlier development view
+lab-07-early-lm324-b.png,42e07bc0b7b652c5bfb1bc9bb0297e9154ef7df4ab7992f0d7e32ff483a05aeb,Earlier development view
+lab-07-early-lm324-c.png,e27e212982c05ec951a5c449340750cec21f33c73905647b51e27fa745d7e922,Earlier development view
+lab-07-early-lm324-d.png,de9470f2be8f393828214d71abac0204a04eeed35890295e43516c0e03cf1805,Earlier development view
+lab-07-early-lm324-e.png,03796cb21b481526e30cc4abe4e6f38abd06750b39ce1f35f5bbf3c042801c47,Earlier development view
+lab-07-early-lm324-f.png,0a812f77257aab609a9664ec7141025b061e144c6977390da9da16dba3e97c50,Earlier development view
+lab-07-early-lm324-ac.png,40c305812759cce9da4dbcfd00b9cd6335ad147d4982434e48a451b2e4b9baef,Earlier development view

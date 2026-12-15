@@ -70,6 +70,12 @@ Lab 8 simulated 3-bit flash ADC comparator thresholds during a DC input-voltage 
 
 The [bench gallery](assets/lab-gallery-2026/) preserves oscilloscope, breadboard, and test-board photographs by lab. The [capture archive](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/download/v1.2.2/analog-lab-captures-2026.zip) adds 60 waveform captures and bench photos. The [supplemental archive](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/download/v1.2.2/analog-lab-supplemental-captures-2026.zip) contains four more records. The [Lab 7 and Lab 8 log archive](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/download/v1.3.0/measurement-captures.zip) includes 28 LTspice measurement screenshots and a checksum index.
 
+## Lab 7 regulator ripple rejection
+
+![LTspice sweep and detailed view of the 2N3904 regulator near 148 kHz](lab-07/supply-rejection.png)
+
+At 1 kHz, the LM339 and 2N3904 regulator model rejects 73.73 dB of supply ripple. A second sweep with 4 Hz spacing finds only 0.46 dB of rejection at 148.068 kHz. The [Lab 7 guide](lab-07/) explains the corrected LTspice measurement and includes all 5,502 simulated values. The [original circuit views](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/download/v1.3.2/LTspice-Circuit-Views.zip) cover amplifiers, regulators, switching converters, and data converters.
+
 ## Lab 8 flash ADC linearity
 
 ![Simulated differential and integral errors at seven 3-bit and 15 4-bit ADC transitions](flash-adc/adc-linearity.png)
@@ -93,6 +99,8 @@ The [Exercise 10 lab report and circuit files](de10-dac/README.md) compare a 3-b
 The circuit studies use LM324, LM339, and NE555 models where identified in the schematics. The bench photos record classroom measurements. The legacy archive preserves its original references.
 
 ## Release
+
+The [Lab 7 release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/tag/v1.3.2) provides the regulator study, plotting code, and 45 indexed circuit views.
 
 The [Lab 6 release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/tag/v1.3.1) includes the four sweeps and original circuit captures. The [converter release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/tag/v1.3.0) includes the ADC data, plotting script, measurement screenshots, and DAC reports. The [circuit files](labs-2026/) and [gallery](assets/lab-gallery-2026/) are available in the repository.
 
