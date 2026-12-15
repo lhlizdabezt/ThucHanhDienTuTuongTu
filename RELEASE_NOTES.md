@@ -1,3 +1,9 @@
+# Analog Electronics Laboratory v1.3.0
+
+- Reran the 3-bit and 4-bit LM339 flash ADC schematics in LTspice 26.1.1 and recorded 22 transition voltages.
+- Checked each transition and recalculated differential and integral nonlinearity against a 3 V reference ladder. The [Lab 8 guide](flash-adc/) documents the endpoint convention and provides a Python script to plot both sweeps.
+- Added 28 indexed LTspice measurement screenshots from Labs 7 and 8. The [previous release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/tag/v1.2.2) retains the two waveform and bench photo archives.
+
 # Analog Electronics Laboratory v1.2.2
 
 - Added a standalone English record of the Exercise 10 DAC measurements with all 24 worksheet values and an editable Typst source.

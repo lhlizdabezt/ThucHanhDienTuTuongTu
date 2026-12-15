@@ -1,10 +1,10 @@
-# Analog Electronics LTspice Laboratory Archive
+# Analog Electronics Laboratory
 
-LTspice and benchtop coursework on operational amplifiers, comparators, timing circuits, filters, voltage regulation, and data conversion. Review the archived simulations or follow the 2026 circuit and photo collection below.
+These labs compare LTspice simulations with breadboard measurements of amplifier, regulator, timing, and converter circuits. Start with the [flash ADC threshold analysis](flash-adc/) or the [LM324 DAC measurements](de10-dac/).
 
-## Evidence map
+## Lab materials
 
-| Material | Path | Review use |
+| Material | Path | Purpose |
 |---|---|---|
 | Laboratory schematics | [`CoHa/`](CoHa/) | LTspice `.asc` files for preparation and practice across eight lab sets, plus the [2026 circuit files](labs-2026/). |
 | Device models | [`CoHa/LM324.cir`](CoHa/LM324.cir), [`CoHa/LM339.cir`](CoHa/LM339.cir) | Simulation support for operational-amplifier and comparator exercises. |
@@ -64,7 +64,13 @@ The Lab 6 LM324 antilog amplifier reaches its first 3.01 dB drop at approximatel
 
 Lab 8 simulated 3-bit flash ADC comparator thresholds during a DC input-voltage sweep. The [4-bit capture](assets/lab-gallery-2026/lab-8-four-bit-flash-adc.png) shows the corresponding 15 comparator outputs. The [Lab 7 regulator PSRR capture](assets/lab-gallery-2026/lab-7-npn-regulator-psrr.png) and [Lab 5 alternate-duty-cycle scope photo](assets/lab-gallery-2026/lab-5-scope-alternate-duty-cycle.jpg) are available in the gallery.
 
-The [bench gallery](assets/lab-gallery-2026/) preserves oscilloscope, breadboard, and test-board photographs by lab. The [capture archive](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/latest/download/analog-lab-captures-2026.zip) adds original waveform captures and bench photos. Its index records the source filename and SHA-256 of each public image. Simulator captures are cropped to their plots, and photo metadata is removed.
+The [bench gallery](assets/lab-gallery-2026/) preserves oscilloscope, breadboard, and test-board photographs by lab. The [capture archive](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/download/v1.2.2/analog-lab-captures-2026.zip) adds 60 waveform captures and bench photos. The [supplemental archive](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/download/v1.2.2/analog-lab-supplemental-captures-2026.zip) contains four more records. The [Lab 7 and Lab 8 log archive](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/download/v1.3.0/measurement-captures.zip) includes 28 LTspice measurement screenshots and a checksum index.
+
+## Lab 8 flash ADC linearity
+
+![Simulated differential and integral errors at seven 3-bit and 15 4-bit ADC transitions](flash-adc/adc-linearity.png)
+
+The LM339 models switched in sequence at all 22 simulated thresholds. With a 3 V reference, the largest absolute integral nonlinearity was 0.00626 LSB for the 3-bit converter and 0.05039 LSB for the 4-bit converter. These values describe the nominal simulation. The [measurement procedure](flash-adc/) explains the different vertical scales and includes the [CSV data](flash-adc/adc-measurements.csv) and [Python check](flash-adc/verify_adc.py).
 
 ## Exercise 10 — LM324 R–2R DAC
 
@@ -77,13 +83,14 @@ The [Exercise 10 lab report and circuit files](de10-dac/README.md) compare a 3-b
 **How do I distinguish generated outputs from schematic inputs?** Open the `.asc` in LTspice with the corresponding `.cir` and `.asy` files nearby. Use `.plt` for saved plot configuration, `.raw` for waveforms, and `.log` for simulator measurements and diagnostics.
 
 **Can I compare a multimeter or scope image directly with a simulated trace?** Match the circuit revision, supply conditions, probe scaling, reference node, and input settings before comparing values.
+
 ## Scope
 
 The circuit studies use LM324, LM339, and NE555 models where identified in the schematics. The bench photos record classroom measurements. The legacy archive preserves its original references.
 
 ## Release
 
-The [latest 2026 lab release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/latest) includes the circuit files, recorded outputs, and gallery.
+The [latest 2026 lab release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/latest) includes the ADC data, plotting script, measurement screenshots, and DAC reports. The [circuit files](labs-2026/) and [gallery](assets/lab-gallery-2026/) are available in the repository.
 
 Download the [Lab 5 replay bundle](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/download/portfolio-refresh-2026-12-07/Analog-Lab-5-Transient-Replay.zip) for the plotting script, the two saved traces, and the generated figures. The [August 2026 archive release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/tag/portfolio-refresh-2026-08-29) preserves the earlier course snapshot.
 
