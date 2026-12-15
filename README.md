@@ -82,11 +82,13 @@ At 1 kHz, the LM339 and 2N3904 regulator model rejects 73.73 dB of supply ripple
 
 The LM339 models switched in sequence at all 22 simulated thresholds. With a 3 V reference, the largest absolute integral nonlinearity was 0.00626 LSB for the 3-bit converter and 0.05039 LSB for the 4-bit converter. These values describe the nominal simulation. The [measurement procedure](flash-adc/) explains the different vertical scales and includes the [CSV data](flash-adc/adc-measurements.csv) and [Python check](flash-adc/verify_adc.py).
 
-## Exercise 10 — LM324 R–2R DAC
+## Exercise 10 on the LM324 R–2R DAC
 
-![The 3-bit DAC code sweep compares ideal, simulated, and breadboard voltage](de10-dac/dac-code-sweep.png)
+![The simulated ladder voltage increases at each code, but the 5 V amplifier stops near 3.495 V](de10-dac/dac-midpoints.png)
 
-The [Exercise 10 lab report and circuit files](de10-dac/README.md) compare a 3-bit ladder and gain-of-two LM324 stage under two supply conditions. The 5 V model leveled off near 3.495 V, compared with approximately 3.60 V on the breadboard. An increased-headroom simulation reproduced all eight levels within 2 mV of the ideal transfer function. The folder includes the two LTspice schematics, their saved transient data, a reproducible plot, the editable report, and the [student measurements record](de10-dac/de10-dac-measurements.pdf).
+The R–2R ladder produced eight distinct levels in LTspice. At code 011 the LM324 would need 3.75 V to maintain a gain of two. On the 5 V supply, it delivered 3.494 V in simulation and 3.55 V on the breadboard. The dots represent simulated voltages sampled halfway through each 1 ms interval.
+
+Read the [breadboard connection sheet](de10-dac/wiring-check.pdf) to locate the two test points. The [Exercise 10 guide](de10-dac/) includes the circuit files, [eight breadboard readings](de10-dac/de10-dac-measurements.pdf), and [Python check](de10-dac/verify_traces.py) for the 5 V and wider-rail simulations.
 
 ## FAQ
 
@@ -98,7 +100,9 @@ The [Exercise 10 lab report and circuit files](de10-dac/README.md) compare a 3-b
 
 The circuit studies use LM324, LM339, and NE555 models where identified in the schematics. The bench photos record classroom measurements. The legacy archive preserves its original references.
 
-## Release
+## Downloads
+
+The [DAC release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/tag/v1.3.3) includes the wiring sheet, editable reports, archived simulation data, and Python scripts. The compact download supports trace analysis without installing LTspice.
 
 The [Lab 7 release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/tag/v1.3.2) provides the regulator study, plotting code, and 45 indexed circuit views.
 
@@ -106,6 +110,4 @@ The [Lab 6 release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/release
 
 Download the [Lab 5 replay bundle](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/download/portfolio-refresh-2026-12-07/Analog-Lab-5-Transient-Replay.zip) for the plotting script, the two saved traces, and the generated figures. The [August 2026 archive release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/tag/portfolio-refresh-2026-08-29) preserves the earlier course snapshot.
 
-## Profile and contact
-
-[GitHub](https://github.com/lhlizdabezt) · [LinkedIn](https://www.linkedin.com/in/lhlizdabezt) · [Facebook](https://www.facebook.com/wageseadrake) · [Instagram](https://www.instagram.com/lhlizdabezt) · [YouTube](https://www.youtube.com/@lhlizdabezt) · [TikTok](https://www.tiktok.com/@wageseadrake) · [22207056@student.hcmus.edu.vn](mailto:22207056@student.hcmus.edu.vn) · [luonghailong.work@gmail.com](mailto:luonghailong.work@gmail.com) · [+84988114708](tel:+84988114708)
+[Luong Hai Long](https://github.com/lhlizdabezt) · [LinkedIn](https://www.linkedin.com/in/lhlizdabezt)

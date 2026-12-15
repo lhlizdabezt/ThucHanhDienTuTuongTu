@@ -1,3 +1,11 @@
+# Analog Electronics Laboratory v1.3.3
+
+The [one-page connection sheet](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.3/de10-dac/wiring-check.pdf) maps the Exercise 10 breadboard to the LM324 package. The ladder produces eight distinct voltage levels, while the simulated output reaches a plateau near 3.495 V on the 5 V supply.
+
+The compact download contains the archived LTspice traces, eight breadboard readings, circuit files, editable reports and Python scripts. Run `python verify_traces.py` in the extracted `de10-dac` directory with NumPy and Matplotlib installed. The script compares 16 simulated output samples with the recorded values. The wider-rail circuit was simulated only.
+
+See the [guide](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/tree/v1.3.3/de10-dac) for the model and instructions to rerun the circuits.
+
 # Analog Electronics Laboratory v1.3.2
 
 Corrected the six AC measurements for the LM339 and 2N3904 regulator. LTspice now reports 73.73 dB at 1 kHz. The [Lab 7 guide](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/tree/v1.3.2/lab-07) explains why a denser sweep near 148 kHz matters.
