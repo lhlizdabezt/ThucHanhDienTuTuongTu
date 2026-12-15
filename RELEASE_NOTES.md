@@ -1,3 +1,9 @@
+# Analog Electronics Laboratory v1.3.1
+
+Three original LTspice captures document the Lab 6 diode and transistor feedback circuits and the diode input stage. The four new sweeps include 2,964 simulated points. The Python check validates the grids and reproduces the 29.67 kHz half-power crossing for Exercise 4B.
+
+The compact archive includes the guide, images, four schematics, data and check script. For a circuit rerun, keep LM324.asy and LM324.cir from the [circuit library](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/tree/v1.3.1/labs-2026) beside the schematics. The [previous release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/tag/v1.3.0) contains the ADC and DAC studies.
+
 # Analog Electronics Laboratory v1.3.0
 
 - Reran the 3-bit and 4-bit LM339 flash ADC schematics in LTspice 26.1.1 and recorded 22 transition voltages.

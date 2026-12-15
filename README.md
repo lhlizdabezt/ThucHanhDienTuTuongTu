@@ -58,7 +58,11 @@ Lab 7 simulated feedback converter. The traces show inductor current, gate and P
 
 ![The AC simulation plots the LM324 antilog amplifier gain and marks its 3.01 dB drop](assets/lab-gallery-2026/lab-6-antilog-ac-sweep.png)
 
-The Lab 6 LM324 antilog amplifier reaches its first 3.01 dB drop at approximately 29.67 kHz relative to its simulated 1 kHz gain. To reproduce the figure, run the [Lab 6 AC schematic](labs-2026/BAI_06__02_THUC_HANH_04B__ANTI_LOG_BANDWIDTH.asc) in LTspice. Pass the generated AC `.raw` file to `python scripts/plot_antilog_response.py`. The script exports the [frequency and gain data](labs-2026/antilog-ac-sweep.csv) and regenerates the plot.
+The [Lab 6 circuit guide](lab-06/) pairs three original LTspice captures with [2,964 simulated data points](lab-06/sweep-data.csv). Changing the diode input bias from 3.10 V to 3.15 V raised the simulated 1 kHz gain from 13.22 dB to 29.99 dB.
+
+![Lab 6 LM324 antilog amplifier with a diode input and resistive feedback](lab-06/diode-input.png)
+
+The circuit view shows the 3.10 V setting. At 3.15 V, the LM324 antilog amplifier reaches its first 3.01 dB drop at approximately 29.67 kHz relative to its simulated 1 kHz gain. To reproduce the figure, run the [Lab 6 AC schematic](labs-2026/BAI_06__02_THUC_HANH_04B__ANTI_LOG_BANDWIDTH.asc) in LTspice. Pass the generated AC `.raw` file to `python scripts/plot_antilog_response.py`. The script exports the [frequency and gain data](labs-2026/antilog-ac-sweep.csv) and regenerates the plot.
 
 ![Seven comparator outputs change state as the simulated input crosses successive thresholds](assets/lab-gallery-2026/lab-8-flash-adc-waveforms.png)
 
@@ -90,7 +94,7 @@ The circuit studies use LM324, LM339, and NE555 models where identified in the s
 
 ## Release
 
-The [latest 2026 lab release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/latest) includes the ADC data, plotting script, measurement screenshots, and DAC reports. The [circuit files](labs-2026/) and [gallery](assets/lab-gallery-2026/) are available in the repository.
+The [Lab 6 release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/tag/v1.3.1) includes the four sweeps and original circuit captures. The [converter release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/tag/v1.3.0) includes the ADC data, plotting script, measurement screenshots, and DAC reports. The [circuit files](labs-2026/) and [gallery](assets/lab-gallery-2026/) are available in the repository.
 
 Download the [Lab 5 replay bundle](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/download/portfolio-refresh-2026-12-07/Analog-Lab-5-Transient-Replay.zip) for the plotting script, the two saved traces, and the generated figures. The [August 2026 archive release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/tag/portfolio-refresh-2026-08-29) preserves the earlier course snapshot.
 
