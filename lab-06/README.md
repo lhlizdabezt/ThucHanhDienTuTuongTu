@@ -1,4 +1,8 @@
-# Lab 6 · LM324 log and antilog amplifiers
+# Lab 6 · LM324 amplifier circuits
+
+Start with the [instrumentation amplifier](rejection/) for common-mode rejection and output clipping, or use the nonlinear circuits below to study the relationship between bias and bandwidth.
+
+## Log and antilog amplifiers
 
 The first two experiments put a nonlinear device in the feedback loop. The third places a diode at the input and a 1 kΩ resistor in the feedback path. The [simulation data](sweep-data.csv) contain two DC sweeps and two small-signal AC sweeps from LTspice 26.1.1 at 27 °C.
 

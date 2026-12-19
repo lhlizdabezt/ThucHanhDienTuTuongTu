@@ -70,6 +70,12 @@ Lab 8 simulated 3-bit flash ADC comparator thresholds during a DC input-voltage 
 
 The [bench gallery](assets/lab-gallery-2026/) preserves oscilloscope, breadboard, and test-board photographs by lab. The [capture archive](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/download/v1.2.2/analog-lab-captures-2026.zip) adds 60 waveform captures and bench photos. The [supplemental archive](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/download/v1.2.2/analog-lab-supplemental-captures-2026.zip) contains four more records. The [Lab 7 and Lab 8 log archive](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/download/v1.3.0/measurement-captures.zip) includes 28 LTspice measurement screenshots and a checksum index.
 
+## Lab 6 common-mode rejection
+
+![Ten common-mode rejection estimates and two cycles of the clipped LM324 output](lab-06/rejection/lm324-response.png)
+
+In a 5 V instrumentation amplifier, resistor mismatch reduced the rejection of a shared 1 kHz input. Ten LTspice runs gave estimates of 63.86 to 89.41 dB using the nominal differential gain. With the inputs 180° apart, the output clipped near ground. The [one-page report](lab-06/rejection/LM324-Rejection.pdf) and [three simulation cases](lab-06/rejection/) explain why the full waveform gives a gain ratio of 49.58 V/V even though the positive half-cycle gives 99.39 V/V.
+
 ## Lab 7 regulator ripple rejection
 
 ![LTspice sweep and detailed view of the 2N3904 regulator near 148 kHz](lab-07/supply-rejection.png)
@@ -101,6 +107,8 @@ Read the [breadboard connection sheet](de10-dac/wiring-check.pdf) to locate the 
 The circuit studies use LM324, LM339, and NE555 models where identified in the schematics. The bench photos record classroom measurements. The legacy archive preserves its original references.
 
 ## Downloads
+
+The [LM324 release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/tag/v1.3.4) includes the three Lab 6 instrumentation amplifier schematics, CSV data, a plot, an editable report, and a Python check.
 
 The [DAC release](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/releases/tag/v1.3.3) includes the wiring sheet, editable reports, archived simulation data, and Python scripts. The compact download supports trace analysis without installing LTspice.
 

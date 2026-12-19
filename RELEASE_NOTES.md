@@ -1,3 +1,9 @@
+# Analog Electronics Laboratory v1.3.4
+
+The [Lab 6 guide](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/tree/v1.3.4/lab-06/rejection) compares resistor mismatch with output clipping in a three-op-amp circuit. All three schematics now load the LM324 model directly. Ten LTspice runs gave estimated common-mode rejection ratios of 63.86 to 89.41 dB using the nominal differential gain.
+
+The compact archive includes the three circuits, 2,174 transient samples, ten tolerance runs, the figure, an editable report, and a Python check. Run `python check.py` with NumPy in the extracted `lab-06/rejection` directory. To rerun the simulations, add the LM324 symbol and model linked in the guide.
+
 # Analog Electronics Laboratory v1.3.3
 
 The [one-page connection sheet](https://github.com/lhlizdabezt/ThucHanhDienTuTuongTu/blob/v1.3.3/de10-dac/wiring-check.pdf) maps the Exercise 10 breadboard to the LM324 package. The ladder produces eight distinct voltage levels, while the simulated output reaches a plateau near 3.495 V on the 5 V supply.
